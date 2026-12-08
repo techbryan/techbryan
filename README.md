@@ -24,13 +24,6 @@ Web     Next.js, PostgreSQL, Prisma, Socket.IO, Docker
 - Building **CyberAtlas**, an Arch Linux security tool for Tor transparent routing with an iptables kill switch
 - Daily setup: Linux with the fish shell
 
-## Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **raq.run** | Profile platform inspired by guns.lol, original code and design | Next.js, PostgreSQL, Prisma, Socket.IO |
-| **CyberAtlas** | Arch Linux security tool: Tor transparent routing with an iptables kill switch (`up`, `down`, `status`) | Python |
-
 ---
 
 <div align="center">
