@@ -14,7 +14,7 @@
 $ whoami
 techbryan
 
-OS      Arch Linux (CachyOS)
+OS      Gentoo Linux
 Shell   fish
 Langs   Python, Rust, C++, JavaScript
 Web     Next.js, PostgreSQL, Prisma, Socket.IO, Docker
