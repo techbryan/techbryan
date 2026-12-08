@@ -27,7 +27,7 @@
 $ whoami
 Bryan
 OS      Arch Linux
-Shell   fish
+Shell   Kitty
 Langs   Python, Rust, C++, JavaScript, Ruby
 Web     Next.js, PostgreSQL, Prisma, Socket.IO, Docker
 
