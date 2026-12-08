@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=190&section=header&text=techbryan&fontSize=62&fontColor=00ff9c&animation=fadeIn&desc=arch%20linux%20%7C%20rust%20%7C%20python%20%7C%20c%2B%2B%20%7C%20js&descSize=18&descColor=8b949e&descAlignY=72" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=190&section=header&text=Bryan&fontSize=62&fontColor=00ff9c&animation=fadeIn&desc=arch%20linux%20%7C%20rust%20%7C%20python%20%7C%20c%2B%2B%20%7C%20js&descSize=18&descColor=8b949e&descAlignY=72" width="100%" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF9C&center=true&vCenter=true&width=800&height=60&lines=%3E+building+raq.run;%3E+tinkering+with+arch+linux;%3E+writing+rust%2C+python%2C+c%2B%2B+and+js" alt="typing animation" />
 
@@ -12,7 +12,7 @@
 
 ```
 $ whoami
-techbryan
+Bryan
 
 OS      Gentoo Linux
 Shell   fish
