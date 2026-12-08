@@ -1,8 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=190&section=header&text=Bryan&fontSize=62&fontColor=ffffff&animation=fadeIn&desc=arch%20linux%20%7C%20rust%20%7C%20python%20%7C%20c%2B%2B%20%7C%20js&descSize=18&descColor=9ca3af&descAlignY=72" width="100%" alt="header" />
+<!-- thin scan-line accent -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=3&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=%3E+building+raq.run;%3E+tinkering+with+arch+linux;%3E+writing+rust%2C+python%2C+c%2B%2B+and+js" alt="typing animation" />
+<!-- animated anime-style banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=230&section=header&text=Bryan&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=arch%20linux%20%7C%20rust%20%7C%20python%20%7C%20c%2B%2B%20%7C%20js%20%7C%20ruby&descSize=16&descColor=9ca3af&descAlignY=56" width="100%" alt="banner" />
+
+<!-- animated typing -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=FFFFFF&center=true&vCenter=true&width=780&height=45&lines=%3E+booting+bryan.exe;%3E+mode%3A+anime;%3E+stack%3A+rust+%2B+python+%2B+ruby;%3E+os%3A+arch+linux" alt="typing animation" />
+
+<!-- anime status line -->
+<p>
+  <code>[ アニメモード: ON ]</code>
+  &nbsp;·&nbsp;
+  <code>ฅ^•ﻌ•^ฅ</code>
+  &nbsp;·&nbsp;
+  <code>// stay clean</code>
+</p>
 
 </div>
 
@@ -14,7 +28,7 @@ $ whoami
 Bryan
 OS      Arch Linux
 Shell   fish
-Langs   Python, Rust, C++, JavaScript
+Langs   Python, Rust, C++, JavaScript, Ruby
 Web     Next.js, PostgreSQL, Prisma, Socket.IO, Docker
 
 - Building **raq.run**, a profile platform inspired by guns.lol, made with original code and design
@@ -31,6 +45,7 @@ Web     Next.js, PostgreSQL, Prisma, Socket.IO, Docker
 <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white&color=2a2a2a" alt="Rust" />
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&color=353535" alt="C++" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&color=404040" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white&color=4a4a4a" alt="Ruby" />
 
 ### Linux and tools
 
