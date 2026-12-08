@@ -61,7 +61,7 @@ Web     Next.js, PostgreSQL, Prisma, Socket.IO, Docker
 
 ## Contact
 
-<img src="https://img.shields.io/badge/Discord-t7wa-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+<img src="https://img.shields.io/badge/Discord-t7wa.-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 <a href="https://t.me/techbryan"><img src="https://img.shields.io/badge/Telegram-techbryan-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="mailto:techbryan@proton.me"><img src="https://img.shields.io/badge/Email-techbryan%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
 
