@@ -7,7 +7,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=230&section=header&text=Bryan&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=arch%20linux%20%7C%20rust%20%7C%20python%20%7C%20c%2B%2B%20%7C%20js%20%7C%20ruby&descSize=16&descColor=9ca3af&descAlignY=56" width="100%" alt="banner" />
 
 <!-- animated typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=FFFFFF&center=true&vCenter=true&width=780&height=45&lines=%3E+booting+bryan.exe;%3E+mode%3A+anime;%3E+stack%3A+rust+%2B+python+%2B+ruby;%3E+os%3A+arch+linux" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=FFFFFF&center=true&vCenter=true&width=780&height=45&lines=%3E+booting+bryan.exe;%3E+mode%3A+anime;%3E+stack%3A+rust+%2B+python+%2B+ruby;%3E+os%3A+Qshell" alt="typing animation" />
 
 <!-- anime status line -->
 <p>
