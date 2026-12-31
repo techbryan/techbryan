@@ -1,18 +1,25 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="techbryan — c++ / rust / ruby / blood" width="100%" />
-</p>
+# techbryan
 
-<p align="center">
-  <img src="assets/setup.svg" alt="daily drivers: Gentoo Linux, Firefox, Mullvad, DuckDuckGo" width="600" />
-</p>
+```
+c++  |  rust  |  ruby  |  blood
+```
 
-## stack
+Always opensource.
+
+## setup
 
 | | |
 |---|---|
-| **Languages** | C++, Rust, Ruby, Python, TypeScript, JavaScript |
-| **Frameworks** | Electron, React, Win32 API, GDI+ |
-| **Tooling** | Git, CMake / MSVC, npm, electron-vite |
+| OS | Gentoo Linux |
+| Browser | Firefox |
+| VPN | Mullvad |
+| Search | DuckDuckGo |
+
+## stack
+
+- **Languages:** C++, Rust, Ruby, Python, TypeScript, JavaScript
+- **Frameworks:** Electron, React, Win32 API, GDI+
+- **Tooling:** Git, CMake / MSVC, npm, electron-vite
 
 ## projects
 
