@@ -1,72 +1,64 @@
+# Hi there, I'm techbryan 👋
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code-Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/UI-Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
+</p>
+
+## About me
+
+- 💻 Developer focused on **Windows desktop tooling, native C++ and Python automation**
+- ⚙️ I like building **end-to-end toolchains** — from native binaries and build scripts to polished GUIs
+- 🎨 Comfortable across the stack: Win32 / GDI+ interfaces, Electron + React frontends, and CLI tooling
+- 🌱 Currently learning more about systems programming and clean architecture
+- 📫 How to reach me: **[add your email or Discord here]**
+
+> **Always opensource.**
+
+## ❤️ I love
+
+**C++** · **Rust** · **Ruby** · **Blood**
+
+## My daily setup
+
+| | |
+|---|---|
+| 🖥️ **Operating System** | Gentoo Linux |
+| 🌐 **Default browser** | Firefox |
+| 🛡️ **Default VPN** | Mullvad |
+| 🔍 **Search engine** | DuckDuckGo |
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Languages | C++, Rust, Ruby, Python, TypeScript, JavaScript |
+| Frameworks | Electron, React, Win32 API, GDI+ |
+| Tooling | Git, CMake / MSVC, npm, electron-vite |
+| OS | Gentoo Linux / Windows |
+
+## Featured projects
+
+### 🔧 [Bullx](https://github.com/techbryan/Bullx)
+Windows toolchain written in C++ and Python with a Win32 builder GUI, a native payload pipeline, and a script-runner frontend built in Electron + React.
+
+### 📦 [Add your next project](https://github.com/techbryan?tab=repositories)
+One line about what it does and the stack it uses.
+
+## GitHub stats
+
 <p align="center">
-  <img src="https://i.imgur.com/xNaqy46.gif"460"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=techbryan&show_icons=true&hide_border=true&theme=dark" alt="techbryan's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techbryan&layout=compact&hide_border=true&theme=dark" alt="Top languages" />
 </p>
-  
-</p>
- <img align="center" src="https://i.imgur.com/iAGz1e9.png" width="1000"/>
-
-‎ 
-<p align="center">
-  <img src="https://api.sefinek.net/api/v2/moecounter/@iCyku?length=5&theme=default&pixelated=true"/>
-</p>
-‎
-‎ 
-<img width="900%" src="https://capsule-render.vercel.app/api?type=slice&color=ffffff&height=20"/>
-
-<h3 align="center">⚙ Languages and Tools:</h3>
-<p align="center">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" />
-  </a>
-</p>
-
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=ffffff&height=20&section=footer"/>
-
-<div align="center">
-<table border="0" cellpadding="0" cellspacing="0" style="border-collapse:collapse;">
-  <tr>
-    <td align="center" valign="middle" width="280" style="padding:20px;">
-      <br/><br/><br/>
-      <img src="https://i.imgur.com/BGyreht.png" width="170" style="border-radius:50%;border:2px solid white;filter:grayscale(100%)"/>
-      <br/><br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=FFFFFF&center=true&width=200&lines=" alt=""/>
-    </td>
-    <td align="left" valign="middle" width="500" style="padding:20px;border-left:1px solid #ffffff30;">
-      <img src="https://streak-stats.demolab.com/?user=BLCK-N&theme=dark&hide_border=true&background=000000&stroke=ffffff&dates=ffffff&text=ffffff&type=svg"/>
-      <br/><br/>
-    </td>
-    </tr>
-</table>
-</div>
-
-![github contribution grid snake animation](https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)![github contribution grid snake animation](https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
 ---
 
-<h2 align="center"> - ᴅɪꜱᴄᴏʀᴅ -  </h2>
-
 <p align="center">
-  <a href="">
-    <img src="https://imgdb.io/i/CZi3J8g.png" width="260"/>
-  </a>
+  <i>Thanks for stopping by — always building something.</i>
 </p>
-
-<p align="center">
-  <a href="https://discord.gg/nightc">
-    <img src="https://img.shields.io/badge/BLACK%20NOCHE-%232C2F33.svg?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>
-</p>
-
