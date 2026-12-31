@@ -1,19 +1,22 @@
-# techbryan
+<p align="center">
+  <img src="assets/banner.svg" alt="techbryan" width="100%" />
+</p>
 
-```
-c++  |  rust  |  ruby  |  blood
-```
-
-Always opensource.
+<p align="center">
+  <img src="https://img.shields.io/badge/c++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/rust-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gentoo-54487A?style=flat-square&logo=gentoo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mullvad-FFD524?style=flat-square&logo=mullvad&logoColor=black" />
+  <img src="https://img.shields.io/badge/DuckDuckGo-DE5833?style=flat-square&logo=duckduckgo&logoColor=white" />
+</p>
 
 ## setup
 
-| | |
-|---|---|
-| OS | Gentoo Linux |
-| Browser | Firefox |
-| VPN | Mullvad |
-| Search | DuckDuckGo |
+<p align="left">
+  <img src="assets/setup.svg" alt="daily setup" width="560" />
+</p>
 
 ## stack
 
